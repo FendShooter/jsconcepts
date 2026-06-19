@@ -13,8 +13,11 @@ html {
   font-size: 62.5%;
 }
 body {
-  height: 100vh;
-  height: 100dvh;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 svg,
 img {
@@ -30,4 +33,9 @@ button {
 a:link,
 :visited {
   color: #333;
+}
+
+.btn-primary {
+  padding-block: 2rem;
+  padding-inline: 2rem;
 }

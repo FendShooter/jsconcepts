@@ -1,10 +1,10 @@
-'use strict';
-
+('use strict');
+import {person as example} from './objects.js';
 // BUG: Modifying function parameter
-function processUsers(users) {
-  users.push({name: 'New User'}); // Mutates original!
-  return users;
-}
+// function processUsers(users) {
+//   users.push({name: 'New User'}); // Mutates original!
+//   return users;
+// }
 
 const myUsers = [{name: 'Alice'}];
 processUsers(myUsers);
@@ -249,3 +249,5 @@ class MyClass {
 
 const myClass = new MyClass(15);
 console.log(myClass);
+
+console.log(example.sing());

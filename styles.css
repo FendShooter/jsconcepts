@@ -31,3 +31,22 @@ a:link,
 :visited {
   color: #333;
 }
+
+#search {
+  margin: 3rem;
+  padding: 1rem;
+}
+
+section {
+  width: 100%;
+  min-height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8rem;
+}
+.box {
+  width: 150px;
+  height: 150px;
+  background-color: pink;
+}

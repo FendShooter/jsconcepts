@@ -7,6 +7,58 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <script src="./index.js"></script>
+    <section class="section">
+      <p id="showError">3 attempts</p>
+      <div class="form_group">
+        <label for="username">username</label>
+        <input type="text" placeholder="username" />
+      </div>
+      <div class="form_group">
+        <label for="password">password</label>
+        <input type="text" placeholder="password" />
+      </div>
+      <div class="form_group">
+        <button type="button" class="btn">LOGIN</button>
+      </div>
+    </section>
+
+    <section class="section">
+      <button id="rollBtnId">Roll Dice!</button>
+
+      <p id="resultDisplayId"></p>
+    </section>
+
+    <section class="section">
+      <h1>Pizza order</h1>
+      <div class="form_group">
+        <label for="pizza">Select your Pizza</label>
+        <select name="pizza" id="pizza">
+          <option value="roman">Roman Pizza</option>
+          <option value="sicilian">Sicilian Pizza</option>
+          <option value="neapolitan">Neapolitan Pizza</option>
+        </select>
+      </div>
+      <div class="form_group">
+        <label for="size">Select your Size</label>
+        <select name="size" id="size">
+          <option value="small">Small</option>
+          <option value="large">Large</option>
+          <option value="extra large">Extra Large</option>
+        </select>
+      </div>
+      <div class="form_group">
+        <label for="topping">Select your Your topping</label>
+        <select name="topping" id="topping">
+          <option value="pepperoni">Pepperoni</option>
+          <option value="sausage">Sausage</option>
+          <option value="mushrooms">Mushrooms</option>
+          <option value="bacon">Bacon</option>
+        </select>
+      </div>
+      <div>
+        <button type="button" id="orderPizza">Send Order</button>
+      </div>
+    </section>
+    <script src="./diceFp.js"></script>
   </body>
 </html>

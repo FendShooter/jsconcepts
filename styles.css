@@ -14,7 +14,12 @@ html {
 }
 body {
   height: 100vh;
-  height: 100dvh;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 25px;
 }
 svg,
 img {
@@ -30,4 +35,40 @@ button {
 a:link,
 :visited {
   color: #333;
+}
+
+.section {
+  width: 100%;
+  padding: 2rem;
+  max-width: 40rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 5px 0 rgba(0, 0, 0, 0.1);
+}
+
+input[type='text'] {
+  width: 90%;
+  padding: 1rem;
+  margin-block: 1rem;
+}
+
+.btn {
+  width: calc(100% / 2);
+  padding: 1rem 0;
+}
+
+#showError {
+  --color-error: red;
+  display: none;
+  font-size: 1.6rem;
+  color: hsl(from var(--color-error) h s l / 70%);
+  background: hsl(from var(--color-error) h s l / 20%);
+  padding: 0.5rem;
+}
+
+#rollBtnId {
+  padding: 5px 10px;
+}
+
+.form_group {
+  color: green;
 }

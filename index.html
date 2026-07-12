@@ -7,6 +7,33 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
+    <div class="container">
+      <button class="btn-toggle" id="btn">Switch Dark / light mode</button>
+      <h1>Local Storage Demo</h1>
+      <p class="para">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum dolore
+        sit, provident soluta nesciunt laudantium perferendis necessitatibus
+        aliquam excepturi consectetur, accusantium et distinctio, iure deleniti?
+        Minima doloremque vitae at expedita, ut et totam possimus praesentium
+      </p>
+      <section class="section">
+        <label for="noteInput">Type your note</label>
+        <textarea id="noteInput" rows="10" cols="35"></textarea>
+        <button id="saveNote">Save note</button>
+        <ul id="listView"></ul>
+      </section>
+
+      <section class="section">
+        <label for="searchInput">Search:</label>
+        <input type="search" id="searchInput" />
+        <button id="btnSearch">Search</button>
+        <button id="btnHistory">View search history</button>
+
+        <section class="section history-section">
+          <ul class="history" id="viewHistory"></ul>
+        </section>
+      </section>
+    </div>
     <script src="./index.js"></script>
   </body>
 </html>

@@ -15,6 +15,9 @@ html {
 body {
   height: 100vh;
   height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 svg,
 img {
@@ -30,4 +33,52 @@ button {
 a:link,
 :visited {
   color: #333;
+}
+
+.container {
+  width: 100%;
+  max-width: 550px;
+}
+
+h1 {
+  margin-block: 15px;
+}
+
+.btn-toggle {
+  padding: 1rem 3rem;
+}
+
+.para {
+  line-height: 1.6;
+  font-size: 1.8rem;
+}
+
+body.dark-mode {
+  color: white;
+  background-color: #000;
+}
+
+.section {
+  margin-block: 5rem;
+}
+
+li {
+  text-transform: capitalize;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+input[type='search'] {
+  padding: 1.5rem;
+  width: 50%;
+}
+
+.history-section {
+  display: none;
+}
+.history-section_vis {
+  background: yellowgreen;
+  width: 100%;
+  padding: 1rem;
+  display: block;
 }

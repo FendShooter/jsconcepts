@@ -13,8 +13,12 @@ html {
   font-size: 62.5%;
 }
 body {
-  height: 100vh;
+  min-height: 2000px;
+
   height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 svg,
 img {
@@ -30,4 +34,38 @@ button {
 a:link,
 :visited {
   color: #333;
+}
+.container {
+  width: 100%;
+  max-width: 55rem;
+  padding: 1.5rem;
+}
+#getLocation {
+  padding: 1rem 2rem;
+}
+
+#displayArea {
+  font-size: 1.8rem;
+  margin-block: 2rem;
+}
+
+#video {
+  box-shadow: 2px 4px 12px #ccc;
+}
+
+.box {
+  position: relative;
+  top: 800px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: teal;
+  width: 150px;
+  height: 150px;
+  font-size: 2rem;
+}
+
+section {
+  border: 1px solid #000;
+  min-height: 2000px;
 }
